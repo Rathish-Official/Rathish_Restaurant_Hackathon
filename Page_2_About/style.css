@@ -1,0 +1,229 @@
+/* Global Resets & Theme Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfaf6; /* Warm cream background */
+    color: #4a3b32; /* Deep warm brown text instead of stark black */
+    line-height: 1.6;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #3e2723; /* Dark brown slate */
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    color: #ffb300; /* Warm gold accent */
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fdfaf6;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #ffb300;
+}
+
+/* Hero Section with Warm Gradient */
+.hero-section {  
+    background: linear-gradient(135deg, #d84315, #8d6e63); /* Deep orange/brown gradient */
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: inset 0 0 100px rgba(0,0,0,0.2);
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #ffe082;
+    font-style: italic;
+}
+
+/* Content Layout Wrapper */
+.content-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 50px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #d84315; /* Warm terracotta primary headers */
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+h2::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background-color: #ffb300;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Our Story styling */
+.our-story p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #5d4037;
+}
+
+/* Specialities Cards Flexbox Layout */
+.speciality-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.card {
+    background-color: #fdfaf6;
+    padding: 20px;
+    border-radius: 8px;
+    width: 240px;
+    border: 1px solid #f5ebe0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    color: #3e2723;
+}
+
+/* Visit Us Section Responsive Layout Grid */
+.visit-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.visit-info p {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: #fff;
+}
+
+.hours-table th, .hours-table td {
+    padding: 12px 15px;
+    border: 1px solid #f5ebe0;
+    text-align: left;
+}
+
+.hours-table th {
+    background-color: #f5ebe0;
+    color: #3e2723;
+    font-weight: bold;
+}
+
+.hours-table tr:nth-child(even) {
+    background-color: #faf6f0;
+}
+
+/* Footer styling */
+.site-footer {
+    background-color: #3e2723;
+    color: #d7ccc8;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    color: #ffb300;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.2s;
+}
+
+.social-links a:hover {
+    color: #fff;
+}
+
+/* Responsive Media Queries */
+@media (min-width: 768px) {
+    .visit-grid {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .visit-info, .table-container {
+        flex: 1;
+    }
+}   
